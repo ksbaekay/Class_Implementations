@@ -1,13 +1,13 @@
 # Student Management System
 
-A. Project Overview
+## A. Project Overview
 
 This is a small Java console program about students and a course. It has 3 classes: Student, Course and Main.
 
 Student keeps the data of one student (name, ID, major, GPA and credits). Course keeps an array of students and can calculate the average GPA and find the student with the most credits. Main creates five students, puts them into an array and a course, and prints the results.
 In this project I used variables, conditions, loops, arrays, constructors and methods. I also used encapsulation (private fields with getters and setters), error handling with exceptions, and composition (a course contains students).
 
-B. Class Descriptions
+## B. Class Descriptions
 
 Student
 Fields (all private): name, id, major, gpa, credits.
@@ -36,7 +36,7 @@ Composition: Course has an array of Student objects. A student is a separate obj
 
 Main:it has 3 static methods for arrays: getTopStudent (student with the highest GPA), countHonors (number of honors students) and totalCredits (sum of all credits). In main() I create five students, fill the array, create a course and print everything.
 
-C. How to Compile and Run
+## C. How to Compile and Run
 Open a terminal in the project folder and run:
 
 ```
@@ -45,10 +45,11 @@ javac *.java
 java Main
 ```
 
-D. Screenshots
+## D. Screenshots
+
 ![Program output](docs/screenshots/output.png)
 
-E. Reflection
+## E. Reflection
 
 In this assignment I learned why setters and private fields are needed. Private fields cannot be changed directly from other classes,аor example, the setGpa method checks the value before saving it.
 The hardest part was connecting Git with IntelliJ and creating the repository. At the beginning I didn't understand how to link them, but after some practice I learned how to commit and push branches.
